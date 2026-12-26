@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thiệp Tết in tên 2027</title>
+<meta name="description" content="Demo portfolio: 44 mẫu thiệp Tết 2027, lọc theo người nhận, xem lớn, chọn mẫu và tính giá dự kiến.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--red:light-dark(#a8101b,#7d0c14);--deep:light-dark(#7a0a12,#4a060b);--gold:#f3c34f;--bg:light-dark(#fff8ec,#170c0b);--card:light-dark(#ffffff,#231413);--ink:light-dark(#2a1210,#f6eadb);--mute:light-dark(#6e4a42,#c9b3a4);--line:light-dark(#ecd9c2,#3d2522)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.08;margin:0}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+nav{background:var(--deep);color:#fbe9c8}
+nav .w{display:flex;gap:18px;align-items:center;min-height:56px;flex-wrap:wrap}
+nav b{font-family:"Playfair Display",serif;font-size:20px;color:var(--gold);margin-inline-end:auto}
+nav a{text-decoration:none;font-size:15px;padding:10px 0}
+.hero{background:var(--red);color:#fff4df}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;padding-block:48px 56px}
+.hero h1{font-size:clamp(38px,5vw,54px);font-weight:600;letter-spacing:-.01em;color:#fff}
+.hero p{font-size:17px;max-width:26em;margin:16px 0 0;opacity:.9}
+.count{display:inline-block;background:var(--gold);color:#4a060b;font-weight:600;border-radius:999px;padding:6px 14px;font-size:14px;margin-bottom:18px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;border:0;font-weight:600;text-decoration:none;font-size:16px}
+.btn.g{background:var(--gold);color:#4a060b}
+.btn.o{background:transparent;color:#fff4df;border:1.5px solid #f3c34f99}
+.fan{position:relative;height:clamp(320px,40vw,500px)}
+.fan img{position:absolute;width:56%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;box-shadow:0 20px 40px #0006;top:8%}
+.fan img:nth-child(1){left:0;transform:rotate(-8deg)}
+.fan img:nth-child(2){left:22%;top:0;z-index:2}
+.fan img:nth-child(3){left:44%;transform:rotate(8deg)}
+.prices{background:var(--deep);color:#fbe9c8}
+.prices .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding-block:8px}
+.prices div{padding:20px 16px;border-inline-start:1px solid #f3c34f33}
+.prices div:first-child{border:0}
+.prices strong{display:block;font-family:"Playfair Display",serif;font-size:clamp(26px,3.4vw,36px);color:var(--gold)}
+.prices span{font-size:15px}
+section{padding-block:56px}
+.head{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;margin-bottom:22px}
+.head h2{font-size:clamp(30px,4vw,44px)}
+.head p{margin:6px 0 0;color:var(--mute)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:22px}
+.chips button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:15px}
+.chips button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px}
+.it{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.it .pic{border:0;padding:0;background:none;display:block}
+.it img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.it .t{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.it h3{font-size:18px}
+.it small{color:var(--mute);font-size:14px}
+.pick{margin-top:auto;min-height:44px;border-radius:10px;border:1.5px solid var(--red);background:transparent;color:var(--red);font-weight:600;font-size:15px}
+:root[data-theme=dark] .pick{color:var(--gold);border-color:var(--gold)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .pick{color:var(--gold);border-color:var(--gold)}}
+.pick[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff!important}
+.note{font-size:14px;color:var(--mute);margin-top:16px}
+.how{background:var(--card);border-block:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:s}
+.steps li{list-style:none;padding:20px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;font-weight:600;margin-bottom:12px}
+.steps b{display:block;font-size:17px;margin-bottom:4px}
+.steps ul,.steps{padding:0;margin:0}
+.order{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+label{display:block;font-weight:600;font-size:15px;margin:14px 0 6px}
+input,textarea{width:100%;font-size:16px;padding:12px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+textarea{min-height:96px;resize:vertical}
+.chosen{display:flex;gap:8px;flex-wrap:wrap;min-height:44px;align-items:center}
+.chosen span{background:var(--red);color:#fff;border-radius:999px;padding:6px 12px;font-size:14px}
+pre{white-space:pre-wrap;background:var(--deep);color:#fbe9c8;border-radius:14px;padding:18px;margin:0;font:15px/1.6 "Be Vietnam Pro",sans-serif;min-height:180px}
+.copy{margin-top:12px}
+.done{color:var(--mute);font-size:14px;margin-inline-start:10px}
+footer{background:var(--deep);color:#fbe9c8;padding-block:28px;font-size:14px}
+.ck{display:flex;gap:10px;align-items:flex-start;font-weight:500}.ck input{width:22px;height:22px;flex:none;margin-top:2px}
+.sum{display:flex;justify-content:space-between;align-items:baseline;margin-top:14px;padding:14px 0;border-bottom:1px solid var(--line)}.sum strong{font-family:"Playfair Display",serif;font-size:30px;color:var(--red)}
+.btn.line{background:transparent;color:var(--ink);border:1.5px solid var(--line)}.copy{margin-inline-end:10px}.full{width:100%;margin-top:12px}
+.pay{max-width:min(94vw,460px)}.pb{background:var(--card);color:var(--ink);border-radius:16px;padding:24px}.pb h2{font-size:30px}.sm{font-size:14px;color:var(--mute);margin:8px 0}
+.amt{display:flex;justify-content:space-between;align-items:baseline;background:var(--red);color:#fff;border-radius:12px;padding:14px 16px;margin:12px 0}.amt strong{font-size:26px;font-family:"Playfair Display",serif;color:var(--gold)}
+.qr{border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center;color:var(--mute);font-size:14px;background:#fff}.qr img,.qr svg{width:min(100%,240px);height:auto;display:block;margin:0 auto 10px;border-radius:8px}.qr .bank{font-weight:700;color:#d2232a;margin-bottom:6px}.qr span{color:#6e4a42}
+.note2{display:flex;gap:8px;align-items:center}.note2 code{flex:1;font:600 16px/1.4 "Be Vietnam Pro",sans-serif;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,560px);width:100%}
+dialog::backdrop{background:#000c}
+dialog img{width:100%;border-radius:14px;display:block}
+.lb{display:flex;gap:10px;justify-content:space-between;align-items:center;margin-top:12px;color:#fff}
+.lb button{min-width:48px;min-height:48px;border-radius:12px;border:0;background:#ffffff22;color:#fff;font-size:18px}
+.lb span{text-align:center;flex:1}
+@media(max-width:860px){.hero .w,.order{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.fan{height:340px;max-width:460px}}
+@media(max-width:520px){.prices .w{grid-template-columns:minmax(0,1fr)}.prices div{border:0;border-top:1px solid #f3c34f33}.prices div:first-child{border:0}.steps{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.it h3{font-size:16px}nav a{display:none}}
+@media(prefers-reduced-motion:no-preference){.it{transition:transform .2s}.it:hover{transform:translateY(-3px)}}
+</style>
+</head>
+<body><div style="background:#fff4d8;color:#613d03;padding:10px;text-align:center;font:600 14px system-ui">Bản demo portfolio · không thu tiền hoặc gửi đơn thật. <a href="../" style="text-decoration:underline">Về portfolio</a></div>
+<nav><div class="w"><b>Thiệp Tết in tên</b><a href="#mau">Mẫu thiệp</a><a href="#cach-dat">Cách đặt</a><a href="#dat-thiep">Đặt thiệp</a><a href="../">Portfolio ↗</a></div></nav>
+
+<header class="hero"><div class="w">
+  <div>
+    <span class="count" id="count">Xuân Đinh Mùi 2027</span>
+    <h1>Thiệp Tết<br>in tên riêng</h1>
+    <p>44 mẫu năm Đinh Mùi. Bạn gửi tên và lời chúc, mình gửi lại thiệp.</p>
+    <div class="cta"><a class="btn g" href="#mau">Xem 44 mẫu</a><a class="btn o" href="#dat-thiep">Đặt thiệp</a></div>
+  </div>
+  <div class="fan"><img src="img/17.webp" alt="Mẫu 17 Đôi dê dưới hoa đào"><img src="img/15.webp" alt="Mẫu 15 Dê vàng phát tài"><img src="img/37.webp" alt="Mẫu 37 Neon Gen Z"></div>
+</div></header>
+
+<div class="prices"><div class="w">
+  <div><strong>29.000đ</strong><span>Thiệp lẻ, 1 người nhận</span></div>
+  <div><strong>69.000đ</strong><span>Gói gia đình 3 thiệp</span></div>
+  <div><strong>149.000đ</strong><span>Thiệp doanh nghiệp có logo</span></div>
+</div></div>
+
+<section id="mau"><div class="w">
+  <div class="head"><div><h2>44 mẫu thiệp</h2><p>Chạm ảnh để xem lớn.</p></div></div>
+  <div class="chips" id="chips" role="group" aria-label="Lọc theo người nhận"></div>
+  <div class="grid" id="grid"></div>
+  <p class="note">Tên và lời chúc trên ảnh mẫu chỉ là ví dụ, sẽ được thay bằng nội dung của bạn.</p>
+</div></section>
+
+<section class="how" id="cach-dat"><div class="w">
+  <div class="head"><h2>Đặt thiệp trong 4 bước</h2></div>
+  <ol class="steps">
+    <li><b>Chọn mẫu</b>Chọn một hay nhiều mẫu.</li>
+    <li><b>Điền tên, lời chúc</b>Để trống lời chúc nếu muốn mình gợi ý.</li>
+    <li><b>Xem tổng tiền</b>Kiểm tra tổng tiền dự kiến.</li>
+    <li><b>Hoàn tất demo</b>Luồng nhận thiệp được mô phỏng.</li>
+  </ol>
+</div></section>
+
+<section id="dat-thiep"><div class="w">
+  <div class="head"><div><h2>Đặt thiệp</h2></div></div>
+  <div class="order">
+    <form id="f">
+      <label>Mẫu đã chọn</label>
+      <div class="chosen" id="chosen"></div>
+      <label for="to">Tên người nhận</label>
+      <input id="to" placeholder="Ví dụ: Ông bà nội, chị Lan, Công ty An Phát">
+      <label for="wish">Lời chúc</label>
+      <textarea id="wish" placeholder="Ví dụ: Chúc ông bà năm mới mạnh khỏe, sống lâu trăm tuổi"></textarea>
+      <label for="from">Tên người gửi (ký cuối thiệp, nếu muốn)</label>
+      <input id="from" placeholder="Ví dụ: Cháu Minh">
+      <label class="ck"><input type="checkbox" id="biz"> Thiệp doanh nghiệp có logo (149.000đ một thiệp, mẫu có logo minh họa)</label>
+    </form>
+    <div>
+      <pre id="msg"></pre>
+      <div class="sum"><span>Tổng tiền dự kiến</span><strong id="total">0đ</strong></div>
+      <button class="btn g copy" id="pay" type="button">Xem tổng tiền</button><button class="btn line copy" id="cp" type="button">Chỉ sao chép tin nhắn</button><span class="done" id="ok" aria-live="polite"></span>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="w">Thiệp Tết in tên · Xuân Đinh Mùi 2027 · Bản trình diễn portfolio · không tiếp nhận giao dịch · <a href="../">Portfolio ↗</a>.</div></footer>
+
+
+
+<dialog id="lb"><img id="lbi" alt=""><div class="lb"><button id="pv" type="button" aria-label="Mẫu trước">‹</button><span id="lbt"></span><button id="nx" type="button" aria-label="Mẫu sau">›</button><button id="cl" type="button" aria-label="Đóng">✕</button></div></dialog>
+
+<script>
+{
+const C=[
+['Dê con đỏ','Ông bà, gia đình','gd'],['Bánh chưng mai vàng','Gia đình','gd'],['Dê vàng tối giản','Bố mẹ','gd'],['Giấy cắt đỏ vàng','Họ hàng, bạn bè','gd ban'],['Thủy mặc dê vàng','Khách hàng, đối tác','cv'],
+['Tranh Đông Hồ','Cả nhà, đậm chất Việt','gd'],['Mâm ngũ quả hoa đào','Ông bà','gd'],['Phố Hội đèn lồng','Hội bạn','ban'],['Ngọc bích huy hiệu vàng','Doanh nghiệp','cv'],['Màu nước dê mẹ con','Gửi mẹ','gd'],
+['Giấy cắt xanh navy','Đối tác','cv'],['Gia đình dê con 3D','Gia đình nhỏ','gd'],['Tết quê','Ông bà ở quê, người xa quê','gd mien'],['Lụa đỏ thêu vàng','Anh chị, họ hàng','gd'],['Dê vàng phát tài','Sếp, đồng nghiệp','cv'],
+['Tối giản mặt trời đỏ','Bạn thân, gu hiện đại','ban'],['Đôi dê dưới hoa đào','Người yêu','yeu'],['Kính chúc thầy cô','Học trò gửi thầy cô','tre'],['Lì xì cho bé','Trẻ con','tre'],['Tết Hà Nội','Người Hà Nội','mien'],
+['Tết Sài Gòn','Người Sài Gòn','mien'],['VIP đen vàng','Khách hàng VIP','cv'],['Pháo hoa giao thừa','Bạn bè','ban'],['Nồi bánh chưng','Bố mẹ, cả nhà','gd'],['Áo dài hoa đào','Chị em, bạn gái','ban yeu'],
+['Tùng hạc chúc thọ','Ông bà, người lớn tuổi','gd'],['Văn phòng bứt phá','Team, đồng nghiệp','cv'],['Dê con kawaii','Bạn thân, gu dễ thương','ban'],['Xuân cố đô Huế','Người Huế','mien'],['Chợ nổi miền Tây','Người miền Tây','mien'],
+['Cành quất sung túc','Họ hàng, hàng xóm','gd'],['Về nhà ăn Tết','Người xa nhà gửi bố mẹ','gd'],['Boss mèo và dê','Người nuôi thú cưng','ban'],['Khay mứt ngày Tết','Cô chú, họ hàng','gd'],['Ông đồ xin chữ','Học sinh, sinh viên','tre'],
+['Cánh đồng hoa xuân','Bạn bè','ban'],['Neon Gen Z','Giới trẻ, hội bạn','ban'],['Gốm sứ men lam','Người lớn, gu thanh lịch','gd cv'],['Hoa đăng bình an','Người thân, cầu bình an','gd'],['Mâm cơm tất niên','Cả nhà','gd'],
+['Phố xuân giấy cắt','Cả nhà, bạn bè','gd ban'],['Xuân về quê nhà','Ông bà ở quê','gd mien'],['Chợ hoa ngày Tết','Hội bạn thân','ban'],['Dê con nhà giấy','Gia đình, anh chị','gd']
+].map((c,i)=>({n:String(i+1).padStart(2,'0'),t:c[0],g:c[1],k:c[2]}));
+const F=[['all','Tất cả'],['gd','Gia đình, ông bà'],['ban','Bạn bè'],['yeu','Người yêu'],['cv','Công việc, đối tác'],['tre','Thầy cô, trẻ em'],['mien','Theo vùng miền']];
+const $=i=>document.getElementById(i);
+let f='all',sel=[],cur=0,shown=C;
+try{const parsed=JSON.parse(localStorage.getItem('thiep-demo-sel')||'[]');sel=Array.isArray(parsed)?[...new Set(parsed.filter(n=>C.some(c=>c.n===n)))]:[]}catch(e){}
+const save=()=>{try{localStorage.setItem('thiep-demo-sel',JSON.stringify(sel))}catch(e){}};
+const d=new Date(),tet=new Date(2027,1,6),days=Math.ceil((tet-new Date(d.getFullYear(),d.getMonth(),d.getDate()))/864e5);
+if(days>0)$('count').textContent='Còn '+days+' ngày nữa là Tết';
+$('chips').innerHTML=F.map(x=>`<button type="button" data-f="${x[0]}" aria-pressed="${x[0]===f}">${x[1]}</button>`).join('');
+function grid(){
+  shown=C.filter(c=>f==='all'||c.k.split(' ').includes(f));
+  $('grid').innerHTML=shown.map((c,i)=>`<article class="it"><button class="pic" type="button" data-i="${i}" aria-label="Xem lớn mẫu ${c.n}"><img loading="lazy" src="img/${c.n}.webp" alt="Mẫu ${c.n} ${c.t}" width="512" height="640"></button><div class="t"><h3>${c.n} · ${c.t}</h3><small>${c.g}</small><button class="pick" type="button" data-n="${c.n}" aria-pressed="${sel.includes(c.n)}">${sel.includes(c.n)?'Đã chọn':'Chọn mẫu này'}</button></div></article>`).join('');
+}
+let msg=function(){
+  const ch=sel.map(n=>C[+n-1]);
+  $('chosen').innerHTML=ch.length?ch.map(c=>`<span>${c.n} · ${c.t}</span>`).join(''):'<small style="color:var(--mute)">Chưa chọn mẫu nào, bấm “Chọn mẫu này” ở phía trên.</small>';
+  const esc=s=>s.trim();
+  $('msg').textContent='Nội dung thiệp Tết (mẫu):\n'+
+   '• Mẫu: '+(ch.length?ch.map(c=>c.n+' '+c.t).join(', '):'(chưa chọn)')+'\n'+
+   '• Người nhận: '+(esc($('to').value)||'...')+'\n'+
+   '• Lời chúc: '+(esc($('wish').value)||'nhờ Đức gợi ý giúp')+'\n'+
+   ($('from').value.trim()?'• Người gửi: '+esc($('from').value)+'\n':'')+
+   '• Số thiệp: '+Math.max(ch.length,1);
+};
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.f){f=b.dataset.f;document.querySelectorAll('#chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));grid()}
+  else if(b.dataset.n){const n=b.dataset.n;sel=sel.includes(n)?sel.filter(x=>x!==n):[...sel,n].sort();save();b.setAttribute('aria-pressed',sel.includes(n));b.textContent=sel.includes(n)?'Đã chọn':'Chọn mẫu này';msg()}
+  else if(b.dataset.i){cur=+b.dataset.i;open()}
+});
+const lb=$('lb');
+function open(){const c=shown[cur];$('lbi').src='img/'+c.n+'.webp';$('lbi').alt='Mẫu '+c.n+' '+c.t;$('lbt').textContent=c.n+' · '+c.t;if(!lb.open)lb.showModal()}
+$('pv').onclick=()=>{cur=(cur-1+shown.length)%shown.length;open()};
+$('nx').onclick=()=>{cur=(cur+1)%shown.length;open()};
+$('cl').onclick=()=>lb.close();
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')$('pv').click();if(e.key==='ArrowRight')$('nx').click()});
+const vnd=n=>n.toLocaleString('vi-VN')+'đ';
+function cost(){const n=sel.length;if(!n)return 0;if($('biz').checked)return n*149000;return Math.floor(n/3)*69000+(n%3)*29000}
+function upd(){ $('total').textContent=vnd(cost()) }
+const _m=msg;msg=function(){_m();upd();$('msg').textContent+='\n• Tổng tiền dự kiến: '+vnd(cost())};
+$('pay').onclick=()=>{if(!sel.length){$('ok').textContent='Bạn chọn ít nhất một mẫu ở phía trên nhé.';document.getElementById('mau').scrollIntoView();return} $('ok').textContent='Đây là bản demo portfolio, không thực hiện thanh toán hay gửi đơn.'};
+$('f').addEventListener('input',msg);$('biz').addEventListener('change',msg);
+$('f').addEventListener('submit',e=>e.preventDefault());
+$('cp').onclick=async()=>{try{await navigator.clipboard.writeText($('msg').textContent);$('ok').textContent='Đã sao chép nội dung mẫu.'}catch(e){$('ok').textContent='Không sao chép được, bạn giữ ngón tay lên khung tin để chép tay.'}};
+grid();msg();
+}
+</script>
+
+
+</body>
+</html>
