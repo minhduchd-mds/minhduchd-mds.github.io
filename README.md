@@ -4,10 +4,10 @@
 
 ## Structure
 
-- `index.html` lists 16 selected projects and design studies with curated featured items, accessible category filters, and accent-insensitive search.
-- `portfolio.js` contains the search and filtering behavior.
+- `index.html` lists 16 selected projects and design studies with curated featured items, quick previews, mobile and desktop filters, and accent-insensitive search.
+- `portfolio.js` manages search, URL-based filters, navigation, quick previews and email copying.
 - Each project directory contains an independent HTML page with a status label, workflow, design rationale and limits. Featured case studies describe public implementation evidence and validation criteria.
-- `style.css` contains the shared responsive layout. The inline SVGs illustrate concepts.
+- `style.css` contains the shared responsive layout. The CSS drawings and inline SVGs illustrate concepts.
 
 ## Preview
 
@@ -15,7 +15,7 @@ Run `python -m http.server 8080 --bind 127.0.0.1` and open http://127.0.0.1:8080
 
 ## Publishing
 
-GitHub Pages serves the main branch. Keep private source links, credentials and user data out of this public site.
+GitHub Pages serves the main branch. Only publish approved contact information. Keep private source links, credentials and user data out of this public site.
 
 ## Content policy
 
