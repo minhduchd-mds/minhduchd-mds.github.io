@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Đỗ Minh Đức, UI/UX & Product Designer tại Hà Nội. Khám phá 16 dự án thiết kế sản phẩm, từ plugin Figma đến trải nghiệm Android trên máy tính.">
-  <meta name="theme-color" content="#0a0a0f">
+  <meta name="theme-color" content="#f7f8fa">
   <title>Đỗ Minh Đức · UI/UX &amp; Product Designer</title>
-  <link rel="stylesheet" href="style.css?v=20261227">
-  <script src="portfolio.js?v=20261227" defer></script>
+  <link rel="stylesheet" href="style.css?v=20261227-omui">
+  <script src="portfolio.js?v=20261227-omui" defer></script>
 </head>
 <body class="home" id="top">
 <a class="skip" href="#projects">Đến danh sách dự án</a>
@@ -15,31 +15,27 @@
   <a class="brand" href="#top"><b>Đ</b> Đỗ Minh Đức</a>
   <button id="menu" hidden aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button>
   <nav id="nav" aria-label="Điều hướng chính">
-    <a href="#projects">Dự án</a><a href="#about">Giới thiệu</a><a href="#approach">Quy trình</a><a href="#contact">Liên hệ</a>
+    <a href="#selected">Sản phẩm</a><a href="#projects">Dự án</a><a href="#about">Giới thiệu</a><a href="#approach">Quy trình</a><a href="#contact">Liên hệ</a>
   </nav>
   <a class="external" href="https://github.com/minhduchd-mds">GitHub ↗</a>
 </header>
 <main>
-  <section class="hero" aria-labelledby="title">
-    <div class="lead">
-      <div class="role">UI/UX &amp; Product Designer</div>
-      <h1 id="title">Bài toán phức tạp.<br><em>Thao tác đơn giản.</em></h1>
-      <p>Tôi là Đức, nhà thiết kế UI/UX tại Hà Nội. Trong 6 năm qua, tôi thiết kế giao diện và xây dựng nguyên mẫu tương tác cho web và di động.</p>
-      <div class="actions">
-        <a class="btn" href="#projects">Xem dự án <span aria-hidden="true">↓</span></a>
-        <a class="outline" href="mailto:dominhduchd10@gmail.com">Gửi email <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg></a>
-      </div>
-    </div>
-    <div class="orbit" aria-hidden="true">
-      <div class="track"></div>
-      <div class="paths"></div>
-      <div class="axis left">Người dùng</div><div class="axis right">Doanh nghiệp</div>
-      <div class="core"><span>THIẾT KẾ ĐỂ</span><strong>Rõ ràng</strong><span>Dễ hiểu, dễ dùng</span></div>
-      <div class="outcome">Trải nghiệm sản phẩm</div>
+  <section class="hero editorial-hero" aria-labelledby="title">
+    <div class="lead"><span class="kicker">ĐỖ MINH ĐỨC · PRODUCT DESIGNER</span><h1 id="title">Phức tạp ở phía sau.<br><em>Đơn giản khi sử dụng.</em></h1><p>6 năm thiết kế UI/UX. Kết nối tư duy sản phẩm, design systems và frontend để tạo trải nghiệm dễ hiểu, có thể triển khai và kiểm chứng.</p><div class="actions"><a class="btn" href="#selected">Khám phá sản phẩm</a><a class="outline" href="#contact">Liên hệ</a></div><div class="skill-line"><span>Figma</span><span>Angular &amp; React</span><span>Design Engineering</span></div></div>
+    <figure class="hero-media"><div class="media-top"><span><i></i> CV Studio</span><span>GIAO DIỆN ỨNG DỤNG / HỒ SƠ MẪU</span></div><img width="1080" height="742" src="assets/cv-studio.webp" alt="CV Studio: trình chọn mẫu và bản xem trước CV A4 của hồ sơ minh họa." fetchpriority="high"><figcaption>Một hồ sơ, nhiều cách trình bày. <a href="cv-studio/">Xem case study ↗</a></figcaption></figure>
+  </section>
+  <section id="selected" class="selected-section" aria-labelledby="selected-title">
+    <div class="editorial-heading"><span class="kicker">01 / SELECTED WORK</span><h2 id="selected-title">Sản phẩm. Không chỉ là màn hình.</h2><p>Khám phá bài toán, quyết định thiết kế và giới hạn của từng sản phẩm.</p></div>
+    <article class="chapter chapter-dark"><div class="chapter-content"><span class="chapter-kicker">01 / PRODUCTIVITY</span><h3>CV Studio</h3><p>Nhập dữ liệu một lần. Thử nhiều mẫu CV, xem trước A4 và chuẩn bị phỏng vấn.</p><div class="chapter-links"><a class="btn" href="cv-studio/">Case study</a><a class="outline" href="https://minhduchd-mds.github.io/cv-template/#studio">Mở ứng dụng ↗</a></div><span class="chapter-note">Web app công khai · Hồ sơ minh họa.</span></div><figure class="chapter-media cv-media"><img src="assets/cv-studio.webp" width="1080" height="742" loading="lazy" alt="Giao diện CV Studio với hồ sơ minh họa"><figcaption>Ảnh giao diện thật, dùng hồ sơ mẫu.</figcaption></figure></article>
+    <div class="editorial-pair">
+      <article class="chapter chapter-light"><div class="chapter-content"><span class="chapter-kicker">02 / AI SERVICE WORKSPACE</span><h3>Bot Hub</h3><p>Điều phối hội thoại đa kênh, kết hợp tự động hóa và chuyển tiếp cho nhân viên.</p><div class="chapter-links"><a class="btn" href="bot-hub/">Case study</a><a class="text-link" href="https://github.com/minhduchd-mds/Customer-service-bot">Mã nguồn ↗</a></div></div><figure class="diagram bot-flow"><div><b>Tiếp nhận</b><span>Đa kênh</span></div><i aria-hidden="true">→</i><div><b>Điều phối</b><span>Bot / nhân viên</span></div><i aria-hidden="true">→</i><div><b>Phản hồi</b><span>Theo dõi</span></div><figcaption>Sơ đồ luồng, không phải ảnh giao diện. Runtime cần cấu hình.</figcaption></figure></article>
+      <article class="chapter chapter-light"><div class="chapter-content"><span class="chapter-kicker">03 / EMBEDDED SYSTEMS</span><h3>SM-OS Mini</h3><p>Thử nghiệm quản lý tài nguyên và chẩn đoán phần cứng trên ESP32-S3.</p><div class="chapter-links"><a class="btn" href="sm-os-mini/">Case study</a><a class="text-link" href="https://github.com/minhduchd-mds/SM-OS-mini">Mã nguồn ↗</a></div></div><figure class="chapter-media sample-media"><img src="assets/sm-os.webp" width="960" height="600" loading="lazy" alt="SM-OS Mini giao diện nguyên mẫu với số liệu mô phỏng"><figcaption>Ảnh UI nguyên mẫu chạy từ mã nguồn · Toàn bộ số liệu là mẫu, không phải đo phần cứng.</figcaption></figure></article>
+      <article class="chapter chapter-light"><div class="chapter-content"><span class="chapter-kicker">04 / WEARABLE RESEARCH</span><h3>UltraOS Companion</h3><p>Nghiên cứu tương tác giữa điện thoại và đồng hồ thông minh.</p><div class="chapter-links"><a class="btn" href="ultraos/">Giới thiệu nghiên cứu</a></div></div><figure class="diagram wearable"><div><b>Điện thoại</b><span>Companion</span></div><i aria-hidden="true">↔</i><div><b>Đồng hồ</b><span>Thiết bị kết nối</span></div><figcaption>Khái niệm nghiên cứu; không công bố mã nguồn/ảnh nội bộ.</figcaption></figure></article>
+      <article class="chapter chapter-light"><div class="chapter-content"><span class="chapter-kicker">05 / RESEARCH LAB</span><h3>RF Observatory</h3><p>Nghiên cứu thu thụ động, quan sát và so sánh dữ liệu hiển thị.</p><div class="chapter-links"><a class="btn" href="rf-observatory/">Case study</a><a class="text-link" href="https://github.com/minhduchd-mds/esp32-rf-high-frequency">Mã nguồn ↗</a></div></div><figure class="diagram research"><div><b>Dữ liệu mẫu</b><span>Mô phỏng</span></div><i aria-hidden="true">→</i><div><b>Hiển thị</b><span>Đọc / so sánh</span></div><figcaption>Sơ đồ thu thụ động; không phải kết quả đo hoặc hiệu chuẩn.</figcaption></figure></article>
     </div>
   </section>
   <section id="projects" aria-labelledby="work">
-    <div class="section-title"><small>Portfolio / 2027</small><h2 id="work">Dự án đã chọn</h2></div>
+    <div class="section-title"><small>Portfolio / 2027</small><h2 id="work">Thư viện dự án.</h2></div>
     <form id="controls" hidden role="search">
       <label class="search"><svg aria-hidden="true" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
         <input id="search" type="search" placeholder="Tìm dự án, công nghệ…" aria-label="Tìm dự án hoặc công nghệ" maxlength="120">
@@ -58,7 +54,7 @@
     <div class="cards">
 <article class="card feature f0" data-tags="All Design Featured" data-note="Designer cần biết lỗi nằm ở đâu và vì sao nên sửa. Mỗi nhận xét cần gắn với một thành phần cụ thể để đội phát triển kiểm tra lại.">
   <a href="desygn-ai/" aria-label="Desygn AI – Từ màn hình Figma đến báo cáo lỗi giao diện.">
-    <div class="visual v0" aria-hidden="true"><div class="audit"><div><b>Desygn AI</b><span>UI REVIEW</span></div><div><i></i>Spacing <strong>16 px</strong></div><div><i></i>Contrast <strong>3.2 : 1</strong></div><div><i></i>Typography <strong>Inter</strong></div></div></div>
+    <div class="visual v0" aria-hidden="true"><span class="media-label">Minh họa luồng</span><div class="audit"><div><b>Desygn AI</b><span>UI REVIEW</span></div><div><i></i>Spacing <strong>Ví dụ</strong></div><div><i></i>Contrast <strong>Ví dụ</strong></div><div><i></i>Typography <strong>Inter</strong></div></div></div>
     <div class="copy"><div class="meta"><span class="badge">Mã nguồn</span> <span class="tech">Figma · TypeScript</span></div>
       <h3>Desygn AI</h3> <p>Từ màn hình Figma đến báo cáo lỗi giao diện.</p>
     </div>
@@ -67,8 +63,7 @@
 </article>
 <article class="card feature f1" data-tags="All System Figma Featured" data-note="Khi kết nối bị gián đoạn, người dùng cần phân biệt thiết bị chưa cấp quyền, mất cáp và phiên làm việc đã kết thúc. Thiết kế dành chỗ riêng cho từng trạng thái.">
   <a href="droiddesk/" aria-label="DroidDesk – Dùng ứng dụng Android trên màn hình máy tính.">
-    <div class="visual v1" aria-hidden="true"><div class="monitor"><div class="desktop"><i></i><i></i><i></i></div></div><div class="phone"></div></div>
-    <div class="copy"><div class="meta"><span class="badge">Có bản phát hành</span> <span class="tech">Android · Windows · macOS</span></div>
+    <div class="visual v1 real-visual"><img src="assets/droiddesk.webp" width="740" height="420" alt="Hình thương hiệu DroidDesk" loading="lazy"><span class="media-label">Hình thương hiệu</span></div><div class="copy"><div class="meta"><span class="badge">Có bản phát hành</span> <span class="tech">Android · Windows · macOS</span></div>
       <h3>DroidDesk</h3> <p>Dùng ứng dụng Android trên màn hình máy tính.</p>
     </div>
   </a>
@@ -76,8 +71,7 @@
 </article>
 <article class="card feature f2" data-tags="All Design Featured" data-note="Nội dung nghề nghiệp được tách khỏi bố cục. Người dùng có thể thử nhiều mẫu mà không cần nhập lại từng mốc công việc.">
   <a href="cv-studio/" aria-label="CV Studio – Một hồ sơ cho cả CV in và portfolio trên web.">
-    <div class="visual v2" aria-hidden="true"><div class="resume"><b>CV</b><em></em><em></em><em></em></div><div class="sheet"><b>Portfolio</b><em></em><em></em></div></div>
-    <div class="copy"><div class="meta"><span class="badge">Web app</span> <span class="tech">Vue · Vite · A4</span></div>
+    <div class="visual v2 real-visual"><img src="assets/cv-studio.webp" width="1080" height="742" alt="Ảnh CV Studio với dữ liệu minh họa" loading="lazy"><span class="media-label">Ảnh app · Hồ sơ mẫu</span></div><div class="copy"><div class="meta"><span class="badge">Web app</span> <span class="tech">Vue · Vite · A4</span></div>
       <h3>CV Studio</h3> <p>Một hồ sơ cho cả CV in và portfolio trên web.</p>
     </div>
   </a>
