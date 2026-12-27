@@ -28,6 +28,7 @@ function render(save = true) {
   $('#empty').hidden = count !== 0;
   $('#clear').hidden = !count || (active === 'All' && !search.value);
   if (save) {
+    try { sessionStorage.setItem('project2027-filters', JSON.stringify({group: active, q: search.value})); } catch {}
     const url = new URL(location.href);
     if (active === 'All') url.searchParams.delete('group');
     else url.searchParams.set('group', active);
@@ -68,6 +69,9 @@ window.addEventListener('popstate', restore);
 window.addEventListener('pageshow', restore);
 restore();
 form.hidden = false;
+for (const card of cards) {
+  card.querySelector('a').addEventListener('click', () => {try { sessionStorage.setItem('project2027-filters', JSON.stringify({group: active, q: search.value})); } catch {}});
+}
 
 for (const card of cards) {
   const button = card.querySelector('.quick');

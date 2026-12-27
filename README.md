@@ -22,3 +22,14 @@ GitHub Pages serves the main branch. Only publish approved contact information. 
 Labels describe the publicly available evidence: source, release, hosted web app, research or prototype. Illustrations are conceptual, not product screenshots. Do not expose private Figma links, unpublished repository content, credentials or client data. Preserve the existing project URLs and validate relative links when updating the index.
 
 - `thiep-tet-2027/` includes 44 optimized preview images and a static, non-payment demonstration of the supplied card interface. No bank details or real order submission are included.
+
+## OMUI Cloud Editorial preview
+
+The feature branch adopts the Apple-inspired editorial hierarchy, a product-led hero,
+five public showcase chapters, and the existing searchable explorer and quick previews.
+See [benchmark and design decisions](docs/PROJECT-2027-BENCHMARK.md).
+Private wearable implementation stays private; illustrative diagrams are labeled.
+
+For local browser QA with Playwright installed, start a local static server on 8769,
+then run `PREVIEW_URL=http://127.0.0.1:8769/ node tests/preview-check.cjs`.
+Use `CHROMIUM_PATH` for an already installed Chromium binary if necessary.
